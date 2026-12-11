@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ab065fac1fdfe5744ad09ba59039ca89
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicSource: {instanceID: 0}
+  - sfxSource: {instanceID: 0}
+  - backgroundMusic: {fileID: 8300000, guid: f90115b354faad84dad626b9339b0548, type: 3}
+  - coinSound: {fileID: 8300000, guid: 2bf7cbac5e13656468106a719e2e9b1d, type: 3}
+  - crashSound: {fileID: 8300000, guid: 6579b1faf6044624cae85c3de3869244, type: 3}
+  - buttonSound: {fileID: 8300000, guid: 645a6ddd97228124e838258ebc1855fd, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
